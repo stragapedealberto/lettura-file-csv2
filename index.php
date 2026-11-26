@@ -33,6 +33,27 @@
 
     <?php
         $file = fopen("pokemon.csv", "r");
+        fgetcsv($file);
+
+        $data = [];
+
+        while (($row = fgetcsv($file, 0, ",")) !== false){
+            $data[] = [
+                "#"          => (int) $row[0],
+                "Name"       => (str) $row[1],
+                "Type 1"     => (str) $row[2],
+                "Type 2"     => (str) $row[3],
+                "Total"      => (int) $row[4],
+                "HP"         => (int) $row[5],
+                "Attack"     => (int) $row[6],
+                "Defense"    => (int) $row[7],
+                "Sp. Atk"    => (int) $row[8],
+                "Sp. Def"    => (int) $row[9],
+                "Speed"      => (int) $row[10],
+                "Generation" => (int) $row[11],
+                "Legendary"  => (boolval) $row[12]
+            ];
+        }
 
         if(!$file){
             die("Errore nell'apertura del File");
@@ -56,6 +77,8 @@
         echo "</table>";
 
         fclose($file);
+
+        var_dump($data);
 
     ?>
     
