@@ -4,6 +4,30 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lettura File CSV</title>
+
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            font-family: sans-serif;
+        }
+
+        table {
+            margin: 20px;
+            border: 2px solid #ccc;
+            border-collapse: collapse; /* Mantiene i bordi puliti */
+        }
+
+        td, th {
+            padding: 12px 16px;       /* Distanza identica interna in tutte le celle */
+            border: 1px solid #ccc;  /* Bordi delle celle */
+            text-align: center;      /* Testo centrato nelle celle */
+        }
+    </style>
+
 </head>
 <body>
 
